@@ -160,6 +160,18 @@ Yifan Wu, Qin Li, Nan Min, Guojin Zhong, Haoyu Zhao, Zhiyuan Li, Houze Xu, <stro
 
 ## Vision Language Action Model
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint &middot; 2026</div><video class="project-video" autoplay muted loop playsinline controls preload="metadata" poster="assets/videos/capo_poster.jpg" aria-label="CAPO demonstrations across six real-world robot tasks"><source src="assets/videos/capo_overview.mp4" type="video/mp4"><a href="assets/videos/capo_overview.mp4">Watch the CAPO demonstrations</a></video></div></div>
+<div class='paper-box-text' markdown="1">
+
+[CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization](https://fvl-repo.github.io/CAPO-Website/)
+
+Guojin Zhong, Weiyao Zhang, Xingyao Lin, Tianyi Lu, <strong class="author-self">Shengqi Xu</strong>, Ziyi Ye, Zuxuan Wu, Yu-Gang Jiang
+
+<p class="paper-links"><a href="https://fvl-repo.github.io/CAPO-Website/assets/pdf/capo_arxiv.pdf">Paper</a><a href="https://fvl-repo.github.io/CAPO-Website/">Project</a><a href="https://github.com/FVL-Repo/CAPO">Code</a></p>
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoRL &middot; 2026</div><img src='images/thinkingvla.png' alt="ThinkingVLA: interleaved vision and language reasoning for robotic manipulation" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 [ThinkingVLA: Interleaved Vision and Language Reasoning for Robotic Manipulation](https://arxiv.org/pdf/2606.17937)

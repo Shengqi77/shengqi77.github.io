@@ -90,7 +90,7 @@ Previously, I received my master's degree from Huazhong University of Science an
 
 Yifan Wu, Qin Li, Nan Min, Guojin Zhong, Haoyu Zhao, Zhiyuan Li, Houze Xu, <strong class="author-self">Shengqi Xu</strong>, Xingyao Lin, Zijie Diao, Zhaoxiang Liu, Shiguo Lian, Shunlin Lu, Shihao Zhao, Ziyi Ye, Zuxuan Wu, Yu-Gang Jiang
 
-<p class="paper-links"><a href="https://arxiv.org/abs/2610.10384v1">arXiv</a><a href="https://fvl-repo.github.io/OpenViTac/">Project</a></p>
+<p class="paper-links"><a href="https://arxiv.org/abs/2610.10384v1">arXiv</a><a href="https://fvl-repo.github.io/OpenViTac/">Project</a><a href="https://github.com/FVL-Repo/OpenViTac">Code</a></p>
 
 <p class="paper-venue"><i>Under Review, 2026.</i></p>
 

@@ -255,7 +255,8 @@ h1:before, .anchor:before {
 .profile-heading:before { display: none; }
 .profile-name-cn { font-size: .55em; font-weight: 400; color: #6b7785; margin-left: .4rem; }
 .profile-intro > p { margin-bottom: .85rem; }
-.profile-intro a { text-decoration: none; color: #285783; }
+.profile-intro > p:not(.profile-eyebrow) { color: #344256; }
+.profile-intro a { text-decoration: none; color: #1f466d; }
 .profile-intro a:hover { text-decoration: underline; }
 .research-topics { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; }
 .research-topics span { padding: .2rem .65rem; border-radius: 5px; background: #f0f4f8; color: #405974; font-size: .78em; font-weight: 600; }

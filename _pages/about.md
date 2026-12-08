@@ -18,7 +18,6 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 <div class="profile-intro" markdown="1">
-<p class="profile-eyebrow">FUDAN UNIVERSITY &middot; EMBODIED AI</p>
 <h1 class="profile-heading">Shengqi Xu <span class="profile-name-cn">&#35768;&#26207;&#26071;</span></h1>
 
 I am a second-year Ph.D. student at the [Fudan Vision and Learning Laboratory](https://fvl.fudan.edu.cn/main.htm), Fudan University, advised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/) and [Prof. Yu-Gang Jiang](https://scholar.google.com/citations?user=f3_FP8AAAAAJ&hl=en). My research focuses on **embodied AI and tactile-driven manipulation**.

@@ -96,7 +96,7 @@ Yifan Wu, Qin Li, Nan Min, Guojin Zhong, Haoyu Zhao, Zhiyuan Li, Houze Xu, <stro
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV &middot; 2026</div><img src='images/ECCV 2026.png' alt="Seeing Touch from Motion paper" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV &middot; 2026</div><video class="project-video" autoplay muted loop playsinline controls preload="metadata" poster="assets/videos/vitacmotor_poster.jpg" aria-label="Seeing Touch from Motion demonstration"><source src="assets/videos/vitacmotor_demo.mp4" type="video/mp4"><a href="assets/videos/vitacmotor_demo.mp4">Watch the Seeing Touch from Motion demonstration</a></video></div></div>
 <div class='paper-box-text' markdown="1">
 [Seeing Touch from Motion: A Unified Modality-Aware Visuo-Tactile Policy with Tactile Motion Correlation](https://arxiv.org/pdf/2606.29941)
 

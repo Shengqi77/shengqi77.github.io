@@ -32,6 +32,8 @@ Previously, I received my master's degree from Huazhong University of Science an
 <div class="news-list" markdown="1">
 
 - *2026.12* Our work [GuidedVTLA](https://shengqi77.github.io/GuidedVTLA-Web/) has been accepted to <strong><i>ICLR 2027</i></strong>!
+- *2026.12* [CAPO](https://fvl-repo.github.io/CAPO-Website/), our work on real-world reinforcement learning for vision-language-action models, has been accepted to <strong><i>ICLR 2027</i></strong>!
+- *2026.12* [OpenViTac](https://fvl-repo.github.io/OpenViTac/), our framework for learning and benchmarking visuo-tactile policies in simulation and on real robots, has been accepted to <strong><i>ICLR 2027</i></strong>!
 - *2026.09* Our work [ThinkingVLA](https://fitz135.github.io/thinkingvla.github.io/) for Interleaved Chain-of-Thought VLA has been accepted by <strong><i>CoRL'26</i></strong>!
 - *2026.07* We introduce [𝒩<sub>0</sub>-Foundation](https://research.neoteai.com/n0-foundation/), a tactile-centric foundation for embodied manipulation spanning infrastructure, data, representation learning, and benchmarks.
 - *2026.07* We introduce [𝒩<sub>0</sub>-VTLA](https://research.neoteai.com/n0-vtla/), a vision-tactile-language-action foundation model with latent tactile tokens.
@@ -79,7 +81,7 @@ Previously, I received my master's degree from Huazhong University of Science an
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review &middot; 2026</div><div class="openvitac-video-grid" role="img" aria-label="OpenViTac demonstrations: gear assembly, chips grasping, USB insertion, and surface roughness classification">
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR &middot; 2027</div><div class="openvitac-video-grid" role="img" aria-label="OpenViTac demonstrations: gear assembly, chips grasping, USB insertion, and surface roughness classification">
 <video class="openvitac-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="https://fvl-repo.github.io/OpenViTac/assets/demos/real/gear_assembly/standard/success/demo.mp4" type="video/mp4"></video>
 <video class="openvitac-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="https://fvl-repo.github.io/OpenViTac/assets/demos/real/grasp_chips/standard/success/demo.mp4" type="video/mp4"></video>
 <video class="openvitac-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="https://fvl-repo.github.io/OpenViTac/assets/demos/real/insert_usb/standard/success/demo.mp4" type="video/mp4"></video>
@@ -92,7 +94,7 @@ Yifan Wu, Qin Li, Nan Min, Guojin Zhong, Haoyu Zhao, Zhiyuan Li, Houze Xu, <stro
 
 <p class="paper-links"><a href="https://arxiv.org/abs/2610.10384v1">arXiv</a><a href="https://fvl-repo.github.io/OpenViTac/">Project</a><a href="https://github.com/FVL-Repo/OpenViTac">Code</a></p>
 
-<p class="paper-venue"><i>Under Review, 2026.</i></p>
+<p class="paper-venue"><i>International Conference on Learning Representations (<strong>ICLR</strong>), 2027.</i></p>
 
 </div>
 </div>
@@ -160,7 +162,7 @@ Yifan Wu, Qin Li, Nan Min, Guojin Zhong, Haoyu Zhao, Zhiyuan Li, Houze Xu, <stro
 
 ## Vision Language Action Model
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review &middot; 2026</div><video class="project-video" autoplay muted loop playsinline controls preload="metadata" poster="assets/videos/capo_poster.jpg" aria-label="CAPO demonstrations across six real-world robot tasks"><source src="assets/videos/capo_overview.mp4" type="video/mp4"><a href="assets/videos/capo_overview.mp4">Watch the CAPO demonstrations</a></video></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR &middot; 2027</div><video class="project-video" autoplay muted loop playsinline controls preload="metadata" poster="assets/videos/capo_poster.jpg" aria-label="CAPO demonstrations across six real-world robot tasks"><source src="assets/videos/capo_overview.mp4" type="video/mp4"><a href="assets/videos/capo_overview.mp4">Watch the CAPO demonstrations</a></video></div></div>
 <div class='paper-box-text' markdown="1">
 
 [CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization](https://fvl-repo.github.io/CAPO-Website/)
@@ -169,7 +171,7 @@ Guojin Zhong, Weiyao Zhang, Xingyao Lin, Tianyi Lu, <strong class="author-self">
 
 <p class="paper-links"><a href="https://fvl-repo.github.io/CAPO-Website/assets/pdf/capo_arxiv.pdf">Paper</a><a href="https://fvl-repo.github.io/CAPO-Website/">Project</a><a href="https://github.com/FVL-Repo/CAPO">Code</a></p>
 
-<p class="paper-venue"><i>Under Review, 2026.</i></p>
+<p class="paper-venue"><i>International Conference on Learning Representations (<strong>ICLR</strong>), 2027.</i></p>
 
 </div>
 </div>

@@ -31,7 +31,7 @@ Previously, I received my master's degree from Huazhong University of Science an
 
 <div class="news-list" markdown="1">
 
-- *2026.12* Our work [GuidedVTLA](https://shengqi77.github.io/GuidedVTLA-Web/) on using contact cues to guide slow and fast VTLA action experts has been accepted to <strong><i>ICLR 2027</i></strong>!
+- *2026.12* Our work [GuidedVTLA](https://shengqi77.github.io/GuidedVTLA-Web/), a contact-aware slow-fast VTLA model, has been accepted to <strong><i>ICLR 2027</i></strong>!
 - *2026.12* Our work [CAPO](https://fvl-repo.github.io/CAPO-Website/) on using reinforcement learning to train VLA policies on real robots has been accepted to <strong><i>ICLR 2027</i></strong>!
 - *2026.12* Our work [OpenViTac](https://fvl-repo.github.io/OpenViTac/) on a unified benchmark for manipulation with vision and touch in simulation and on real robots has been accepted to <strong><i>ICLR 2027</i></strong>!
 - *2026.09* Our work [ThinkingVLA](https://fitz135.github.io/thinkingvla.github.io/) for Interleaved Chain-of-Thought VLA has been accepted by <strong><i>CoRL'26</i></strong>!

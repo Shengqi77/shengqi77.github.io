@@ -31,9 +31,9 @@ Previously, I received my master's degree from Huazhong University of Science an
 
 <div class="news-list" markdown="1">
 
-- *2026.12* Our work [GuidedVTLA](https://shengqi77.github.io/GuidedVTLA-Web/) has been accepted to <strong><i>ICLR 2027</i></strong>!
-- *2026.12* [CAPO](https://fvl-repo.github.io/CAPO-Website/), our work on real-world reinforcement learning for vision-language-action models, has been accepted to <strong><i>ICLR 2027</i></strong>!
-- *2026.12* [OpenViTac](https://fvl-repo.github.io/OpenViTac/), our framework for learning and benchmarking visuo-tactile policies in simulation and on real robots, has been accepted to <strong><i>ICLR 2027</i></strong>!
+- *2026.12* [GuidedVTLA](https://shengqi77.github.io/GuidedVTLA-Web/), our contact-aware slow-fast VTLA model, has been accepted to <strong><i>ICLR 2027</i></strong>!
+- *2026.12* [CAPO](https://fvl-repo.github.io/CAPO-Website/), our real-world reinforcement learning method for VLA models, has been accepted to <strong><i>ICLR 2027</i></strong>!
+- *2026.12* [OpenViTac](https://fvl-repo.github.io/OpenViTac/), our sim-and-real framework for visuo-tactile policy learning and benchmarking, has been accepted to <strong><i>ICLR 2027</i></strong>!
 - *2026.09* Our work [ThinkingVLA](https://fitz135.github.io/thinkingvla.github.io/) for Interleaved Chain-of-Thought VLA has been accepted by <strong><i>CoRL'26</i></strong>!
 - *2026.07* We introduce [𝒩<sub>0</sub>-Foundation](https://research.neoteai.com/n0-foundation/), a tactile-centric foundation for embodied manipulation spanning infrastructure, data, representation learning, and benchmarks.
 - *2026.07* We introduce [𝒩<sub>0</sub>-VTLA](https://research.neoteai.com/n0-vtla/), a vision-tactile-language-action foundation model with latent tactile tokens.

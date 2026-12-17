@@ -31,6 +31,7 @@ Previously, I received my master's degree from Huazhong University of Science an
 
 <div class="news-list" markdown="1">
 
+- *2026.12* Our work [GuidedVTLA](https://shengqi77.github.io/GuidedVTLA-Web/) has been accepted to <strong><i>ICLR 2027</i></strong>!
 - *2026.09* Our work [ThinkingVLA](https://fitz135.github.io/thinkingvla.github.io/) for Interleaved Chain-of-Thought VLA has been accepted by <strong><i>CoRL'26</i></strong>!
 - *2026.07* We introduce [𝒩<sub>0</sub>-Foundation](https://research.neoteai.com/n0-foundation/), a tactile-centric foundation for embodied manipulation spanning infrastructure, data, representation learning, and benchmarks.
 - *2026.07* We introduce [𝒩<sub>0</sub>-VTLA](https://research.neoteai.com/n0-vtla/), a vision-tactile-language-action foundation model with latent tactile tokens.
@@ -65,7 +66,7 @@ Previously, I received my master's degree from Huazhong University of Science an
 </div>
 </div>
 
-<div class='paper-box paper-box--guidedvtla'><div class='paper-box-image'><div><div class="badge">Under Review &middot; 2026</div><video class="project-video" autoplay muted loop playsinline controls preload="metadata" poster="assets/videos/guidedvtla_overview_poster.jpg" aria-label="GuidedVTLA project overview"><source src="assets/videos/guidedvtla_overview.mp4" type="video/mp4"><a href="assets/videos/guidedvtla_overview.mp4">Watch the GuidedVTLA project overview</a></video></div></div>
+<div class='paper-box paper-box--guidedvtla'><div class='paper-box-image'><div><div class="badge">ICLR &middot; 2027</div><video class="project-video" autoplay muted loop playsinline controls preload="metadata" poster="assets/videos/guidedvtla_overview_poster.jpg" aria-label="GuidedVTLA project overview"><source src="assets/videos/guidedvtla_overview.mp4" type="video/mp4"><a href="assets/videos/guidedvtla_overview.mp4">Watch the GuidedVTLA project overview</a></video></div></div>
 <div class='paper-box-text' markdown="1">
 [GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement](https://shengqi77.github.io/GuidedVTLA-Web/)
 
@@ -73,7 +74,7 @@ Previously, I received my master's degree from Huazhong University of Science an
 
 <p class="paper-links"><a href="https://shengqi77.github.io/GuidedVTLA-Web/assets/GuidedVTLA.pdf">Paper</a><a href="https://shengqi77.github.io/GuidedVTLA-Web/">Project</a><a href="https://github.com/Shengqi77/GuidedVTLA">Code</a><a href="https://huggingface.co/datasets/XSQ77/GuidedVTLA-UniVTAC">Data</a><a href="https://huggingface.co/XSQ77/GuidedVTLA-UniVTAC-CKPT">Checkpoints</a></p>
 
-<p class="paper-venue"><i>Under Review, 2026.</i></p>
+<p class="paper-venue"><i>International Conference on Learning Representations (<strong>ICLR</strong>), 2027.</i></p>
 
 </div>
 </div>

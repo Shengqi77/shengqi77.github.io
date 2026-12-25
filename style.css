@@ -63,7 +63,7 @@ footer{font-size:12px;gap:5px}dialog{padding:14px}.dialog-head h3{font-size:16px
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .bio p,.info h4,.info p{display:block;text-wrap:pretty}
 .bio strong{white-space:normal}
-.info h4{text-wrap:balance}
+.info h4{text-wrap:wrap}
 .bio .seeking strong{color:#205e7d}
 .demo-grid{display:grid;width:100%;height:100%;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:1px;background:var(--paper)}
 .thumb .demo-grid video,.player .demo-grid video{width:100%;height:100%;object-fit:cover;min-height:0}

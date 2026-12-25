@@ -61,10 +61,14 @@ footer{font-size:12px;gap:5px}dialog{padding:14px}.dialog-head h3{font-size:16px
 }
 @media(max-width:370px){nav{font-size:12px}.contacts{gap:11px;font-size:13px}main{width:calc(100% - 28px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-.bio p,.info h4,.info p,
-.bio strong{display:inline}
+.bio p,.info h4,.info p{display:block;text-wrap:pretty}
+.bio strong{white-space:normal}
 .info h4{text-wrap:balance}
-@media(min-width:701px){.bio p:first-child strong{white-space:nowrap}}
+.bio .seeking strong{color:#205e7d}
+.demo-grid{display:grid;width:100%;height:100%;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:1px;background:var(--paper)}
+.thumb .demo-grid video,.player .demo-grid video{width:100%;height:100%;object-fit:cover;min-height:0}
+.player .demo-grid{aspect-ratio:16/9;max-height:65dvh;height:auto;margin:auto}
+.player .demo-grid video{object-fit:contain;background:#161a1e}
 .dialog-summary{font-size:14px;margin:10px 0 0;color:var(--dim)}
 .dialog-summary:empty{display:none}
 
@@ -81,3 +85,4 @@ footer{font-size:12px;gap:5px}dialog{padding:14px}.dialog-head h3{font-size:16px
 @media(max-width:840px){header{flex-direction:column;gap:12px}}
 @media(max-width:700px){header{gap:28px}.intern{grid-template-columns:48px 1fr;gap:13px;align-items:start}.intern img{height:auto}.company{display:block}.intern p{margin-top:7px}.pubgroup>h3{font-size:17px}nav{gap:4px;font-size:12.5px}}
 @media(max-width:370px){nav{font-size:11.5px}}
+.term{white-space:nowrap}

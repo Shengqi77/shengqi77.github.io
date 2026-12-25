@@ -14,6 +14,13 @@ const watch=new IntersectionObserver(items=>{
   update();
 },{threshold:.08});
 previews.forEach(v=>watch.observe(v));
+const grid=document.querySelector('.demo-grid');
+grid?.addEventListener('error',()=>{
+  const image=new Image();
+  image.alt='OpenViTac';
+  image.src=grid.closest('button').dataset.media;
+  grid.replaceWith(image);
+},{capture:true,once:true});
 document.addEventListener('visibilitychange',update);
 update();
 document.querySelectorAll('[data-media]').forEach(button=>button.onclick=()=>{
@@ -23,6 +30,19 @@ document.querySelectorAll('[data-media]').forEach(button=>button.onclick=()=>{
   dialog.querySelector('.links').replaceChildren(...Array.from(row.querySelectorAll('.links a'),node=>node.cloneNode(true)));
   dialog.querySelector('.dialog-summary').textContent=row.querySelector('.thumb span')?.textContent||'';
   const file=button.dataset.media;
+  const grid=button.querySelector('.demo-grid');
+  if(grid){
+    const large=grid.cloneNode(true);
+    player.replaceChildren(large);
+    dialog.showModal();
+    update();
+    large.querySelectorAll('video').forEach(v=>{
+      v.controls=true;
+      v.muted=true;
+      v.play().catch(()=>{});
+    });
+    return;
+  }
   const video=file.endsWith('.mp4');
   const media=document.createElement(video?'video':'img');
   if(video){media.controls=true;media.playsInline=true;media.loop=true;media.muted=true}
